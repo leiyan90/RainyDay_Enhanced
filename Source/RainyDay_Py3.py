@@ -2166,7 +2166,8 @@ if FreqAnalysis:
             y_min, x_min = np.argwhere(catmask != 0).min(axis=0)
             y_max, x_max = np.argwhere(catmask != 0).max(axis=0)
 
-            homegrid = np.multiply(intensegrid[y_min:y_max + 1, x_min:x_max + 1], trimmask)
+            #homegrid = np.multiply(intensegrid[y_min:y_max + 1, x_min:x_max + 1], trimmask)
+            homegrid = intensegrid[y_min:y_max + 1, x_min:x_max + 1]
 
 
 
